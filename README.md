@@ -4,6 +4,9 @@
 
 # 🐎 Tatar-Nogay Kültürü: Deşt-i Kıpçak'ın Seslenişi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 > *"Dilde, fikirde, işte birlik!"*
 > - **İsmail Gaspıralı (Kırım Tatarı Mütefekkir ve Aydınlanmacı)**
 
